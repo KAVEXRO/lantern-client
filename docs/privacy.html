@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101216">
+  <meta name="description" content="Privacy and security information for the Lantern Minecraft launcher.">
+  <title>Privacy & Security — Lantern</title>
+  <link rel="icon" href="assets/lantern-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site-config.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Lantern home"><img src="assets/lantern-mark.svg" alt="" width="36" height="36"><span>lantern<span class="brand-period">.</span></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+    <nav class="nav-links" id="nav-links"><a href="index.html#features">Features</a><a href="index.html#how-it-works">How it works</a><a class="nav-cta" href="downloads/lantern.jar" download>Download <span>↗</span></a></nav>
+  </header>
+  <main class="legal-main section-wrap">
+    <div class="eyebrow"><span class="pulse-dot"></span> LANTERN / PRIVACY & SECURITY</div>
+    <h1>Know what stays<br><em>on your device.</em></h1>
+    <p class="legal-intro">This page describes the data handling in the current Lantern 0.1.0 launcher build and the static project website. It is a plain-language technical summary, not legal advice.</p>
+    <div class="legal-meta"><span>LAST UPDATED: NOVEMBER 29, 2026</span><span>APPLIES TO: LANTERN 0.1.0</span></div>
+
+    <section class="legal-section">
+      <div class="legal-index">01</div><div><h2>What Lantern stores locally</h2><p>When you sign in, Lantern writes an <code>account.json</code> file in its application data folder. The current build stores your Microsoft refresh token, your Minecraft profile name, your profile UUID, and the application client ID used for sign-in.</p><div class="warning-panel"><b>Important security limitation</b><p>The saved refresh token is <strong>not encrypted</strong>. On macOS and Linux, Lantern creates the file with permissions intended to make it readable only by your user account. On Windows, it relies on the permissions of your Windows user profile. Anyone who can access this file may be able to use the saved sign-in session. Do not share it, upload it, or include it in bug reports.</p></div></div>
+    </section>
+    <section class="legal-section">
+      <div class="legal-index">02</div><div><h2>Where local files live</h2><p>By default, Lantern uses these folders:</p><ul class="path-list"><li><b>Windows</b><code>%APPDATA%\Lantern</code></li><li><b>macOS</b><code>~/Library/Application Support/Lantern</code></li><li><b>Linux</b><code>~/.local/share/lantern</code></li></ul><p>The folder contains launcher settings, instance configuration, downloaded game files, and — after sign-in — the account file described above. You can change the data location with the <code>LANTERN_HOME</code> environment variable.</p></div>
+    </section>
+    <section class="legal-section">
+      <div class="legal-index">03</div><div><h2>Services the launcher contacts</h2><p>Lantern communicates directly with third-party services needed for its features:</p><ul><li><b>Microsoft identity platform</b> for device-code sign-in and token refresh.</li><li><b>Xbox Live and XSTS</b> as part of Microsoft's account authentication flow.</li><li><b>Minecraft Services</b> to exchange the Xbox authentication result and retrieve the Java profile.</li><li><b>Mojang</b> endpoints for Minecraft version metadata, libraries, assets, and Java runtime files.</li><li><b>Fabric</b> for Fabric loader metadata and files.</li><li><b>Modrinth</b> for mod search, version metadata, dependencies, and mod downloads.</li></ul><p>Those providers process requests under their own terms and privacy policies. Lantern does not operate these services.</p></div>
+    </section>
+    <section class="legal-section">
+      <div class="legal-index">04</div><div><h2>Analytics and Lantern servers</h2><p>The current launcher source does not include an app-owned analytics or telemetry integration, and it does not use a Lantern-operated account backend. Its network requests are made to the third-party services listed above.</p><p>The project website is a static site intended for GitHub Pages. It does not include advertising, analytics scripts, tracking pixels, or a contact form. GitHub may process normal website request data when it hosts the site; refer to GitHub's own policies for details.</p></div>
+    </section>
+    <section class="legal-section">
+      <div class="legal-index">05</div><div><h2>Keeping your account safe</h2><ul><li>Keep your operating-system user account protected.</li><li>Do not send <code>account.json</code> to anyone or publish your Lantern data folder.</li><li>Before sharing a diagnostic bundle or backup, check that it does not contain your application data folder.</li><li>Use Lantern's Account page to sign out when you no longer want the launcher to keep the local sign-in session.</li></ul></div>
+    </section>
+    <section class="legal-section">
+      <div class="legal-index">06</div><div><h2>Changes to this page</h2><p>This summary describes version 0.1.0. Data handling may change in later versions. Check the version and the project's source code when updating Lantern.</p><p>For account, purchase, or service questions, contact the relevant provider directly. For project-specific issues, use the project's public repository issue tracker once its link is published.</p></div>
+    </section>
+    <div class="legal-back"><a class="button button-primary" href="index.html">Back to Lantern <span>↗</span></a></div>
+  </main>
+  <footer class="site-footer section-wrap"><a class="brand footer-brand" href="./"><img src="assets/lantern-mark.svg" alt="" width="30" height="30"><span>lantern<span class="brand-period">.</span></span></a><p>Independent project. Not affiliated with Mojang or Microsoft.</p><div class="footer-links"><a href="index.html">Home</a><a href="https://www.minecraft.net" target="_blank" rel="noopener">Minecraft ↗</a><a class="repo-link" hidden target="_blank" rel="noopener">GitHub ↗</a></div><span class="copyright">© <span id="year">2026</span> LANTERN</span></footer>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101216">
+  <meta name="description" content="Lantern is a lightweight Minecraft: Java Edition launcher for separate instances, Vanilla and Fabric, and Modrinth mod management.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lantern — Minecraft, your way">
+  <meta property="og:description" content="A lightweight Minecraft: Java Edition launcher with separate instances and simple mod management.">
+  <meta property="og:image" content="assets/lantern-og.svg">
+  <title>Lantern — Minecraft, your way</title>
+  <link rel="icon" href="assets/lantern-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site-config.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Lantern home">
+      <img src="assets/lantern-mark.svg" alt="" width="36" height="36">
+      <span>lantern<span class="brand-period">.</span></span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+    <nav class="nav-links" id="nav-links">
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="privacy.html">Privacy</a>
+      <a class="nav-cta" href="downloads/lantern.jar" download>Download <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse-dot"></span> MINECRAFT: JAVA EDITION <span class="eyebrow-divider">/</span> VERSION 0.1.0</div>
+        <h1>Your Minecraft.<br><span class="headline-accent">Your instances.</span></h1>
+        <p class="hero-lede">A lightweight launcher that keeps your game setups separate, your mods manageable, and the path to playing simple.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="downloads/lantern.jar" download>Get Lantern <span aria-hidden="true">↓</span></a>
+          <a class="button button-quiet" href="#features">Explore features <span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="hero-meta"><span>JAVA 21+</span><i></i><span>WINDOWS · macOS · LINUX*</span><i></i><span>EARLY BUILD</span></div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of the Lantern launcher interface">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="app-window">
+          <div class="window-top"><div class="window-lights"><b></b><b></b><b></b></div><span>LANTERN / PLAY</span><span class="window-version">0.1.0</span></div>
+          <div class="window-body">
+            <aside class="mock-sidebar">
+              <div class="mock-brand"><img src="assets/lantern-mark.svg" alt="" width="23" height="23"><b>lantern</b></div>
+              <div class="mock-nav active"><span class="nav-glyph">◫</span> Play</div>
+              <div class="mock-nav"><span class="nav-glyph">◇</span> Mods</div>
+              <div class="mock-nav"><span class="nav-glyph">⌕</span> Browse</div>
+              <div class="mock-nav"><span class="nav-glyph">◎</span> Account</div>
+              <div class="mock-nav"><span class="nav-glyph">⚙</span> Settings</div>
+              <div class="mock-account"><span class="avatar-dot">L</span><span>Not signed in</span></div>
+            </aside>
+            <div class="mock-content">
+              <div class="mock-kicker">SELECTED INSTANCE</div>
+              <div class="mock-game-title">Survival <span class="mock-tag">FABRIC</span></div>
+              <div class="mock-subtitle">Minecraft 1.21.4 <span>·</span> 4.0 GB memory</div>
+              <div class="mock-world">
+                <div class="world-sun"></div><div class="world-mountain back"></div><div class="world-mountain front"></div><div class="world-ground"></div>
+                <div class="world-caption"><span>INSTANCE 01</span><b>Ready when you are.</b></div>
+              </div>
+              <div class="mock-play-row"><div><span class="status-light"></span> Ready to launch</div><span class="mock-play">PLAY DEMO <b>↗</b></span></div>
+              <div class="mock-console"><span>LAUNCH LOG</span><span>Install progress and game output appear here.</span><span class="console-cursor">▍</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="floating-note note-top"><span class="note-icon">✳</span><span><b>Separate worlds</b><small>Independent instances</small></span></div>
+        <div class="floating-note note-bottom"><span class="note-icon mod-icon">⌘</span><span><b>Modrinth inside</b><small>Browse and manage mods</small></span></div>
+      </div>
+      <div class="hero-foot"><span class="scroll-label">SCROLL TO EXPLORE</span><span class="scroll-line"></span><span class="hero-index">01 / 04</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Lantern features"><div class="ticker-track"><span>SEPARATE INSTANCES</span><b>✳</b><span>VANILLA + FABRIC</span><b>✳</b><span>MODRINTH BROWSING</span><b>✳</b><span>JAVA EDITION</span><b>✳</b><span>SEPARATE INSTANCES</span><b>✳</b><span>VANILLA + FABRIC</span><b>✳</b><span>MODRINTH BROWSING</span><b>✳</b><span>JAVA EDITION</span><b>✳</b></div></section>
+
+    <section class="features section-wrap" id="features">
+      <div class="section-heading"><div><div class="section-label">02 — THE TOOLKIT</div><h2>Everything in its<br><em>own place.</em></h2></div><p>Lantern is built around one simple idea: each setup should be easy to create, understand, and keep tidy.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card feature-large">
+          <div class="feature-top"><span class="feature-number">01 / INSTANCES</span><span class="feature-symbol">▦</span></div>
+          <div class="instance-stack"><div class="instance-card"><span class="instance-icon">✦</span><span><b>Survival</b><small>1.21.4 · Fabric</small></span><span class="instance-arrow">↗</span></div><div class="instance-card instance-muted"><span class="instance-icon vanilla-icon">◈</span><span><b>Vanilla test</b><small>1.20.6 · Vanilla</small></span><span class="instance-arrow">↗</span></div></div>
+          <h3>Separate game instances</h3><p>Give each setup its own game version, mods, memory allocation, and game folder. Keep experiments away from your main world.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-top"><span class="feature-number">02 / MODS</span><span class="feature-symbol">✳</span></div>
+          <div class="mod-pills"><span>Sodium</span><span>Lithium</span><span>Iris</span><span>Mod Menu</span><span>+ more</span></div>
+          <h3>Modrinth, built in</h3><p>Search for Fabric mods and add them to an instance. Toggle managed mods and choose curated sets.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-top"><span class="feature-number">03 / SETUP</span><span class="feature-symbol">⌁</span></div>
+          <div class="loader-compare"><div><span class="loader-mark vanilla-mark">V</span><b>Vanilla</b><small>Classic game</small></div><div class="loader-plus">+</div><div><span class="loader-mark fabric-mark">F</span><b>Fabric</b><small>Mod-ready</small></div></div>
+          <h3>Vanilla or Fabric</h3><p>Choose a Minecraft release and let Lantern fetch the game files, libraries, assets, and matching Java runtime.</p>
+        </article>
+        <article class="feature-card feature-wide">
+          <div class="feature-top"><span class="feature-number">04 / CONTROL</span><span class="feature-symbol">◉</span></div>
+          <div class="settings-visual"><div class="slider-row"><span>MEMORY</span><b>4 GB</b></div><div class="slider-track"><i></i></div><div class="settings-chips"><span>JVM ARGUMENTS</span><span>JAVA PATH</span><span>AUTO UPDATE</span></div></div>
+          <h3>Your settings, your call</h3><p>Set memory, add Java arguments, choose a Java executable, and manage the update behaviour for each instance.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="workflow" id="how-it-works">
+      <div class="section-wrap workflow-inner">
+        <div class="section-heading workflow-heading"><div><div class="section-label">03 — GET GOING</div><h2>From fresh install<br>to <em>first launch.</em></h2></div><p>No account needed to try the demo mode. Sign in with Microsoft when you're ready to launch with a Minecraft: Java Edition account.</p></div>
+        <div class="steps">
+          <article class="step"><div class="step-number">01</div><div class="step-line"></div><div><h3>Download</h3><p>Get the Lantern JAR and run it with Java 21 or newer.</p></div></article>
+          <article class="step"><div class="step-number">02</div><div class="step-line"></div><div><h3>Create an instance</h3><p>Choose a Minecraft release, Vanilla or Fabric, and any mod sets you want.</p></div></article>
+          <article class="step"><div class="step-number">03</div><div class="step-line"></div><div><h3>Play your way</h3><p>Try demo mode, or configure Microsoft sign-in to launch the full game.</p></div></article>
+        </div>
+        <div class="auth-notice"><div class="auth-notice-icon">i</div><div><b>About Microsoft sign-in</b><p>Full sign-in needs a registered Microsoft application ID and separate approval from Minecraft Services. An unapproved ID can still return HTTP 403 at the final Minecraft step. Demo mode works without this setup. <a href="https://aka.ms/mce-reviewappid" target="_blank" rel="noopener">Minecraft app review ↗</a></p></div></div>
+      </div>
+    </section>
+
+    <section class="limits-section section-wrap">
+      <div class="section-heading"><div><div class="section-label">A NOTE BEFORE YOU INSTALL</div><h2>Know the current<br><em>boundaries.</em></h2></div><p>Lantern is an early build. Here is what this version supports today, and what it does not try to do yet.</p></div>
+      <div class="limits-grid">
+        <div class="limit-item"><span class="limit-check">✓</span><div><b>Minecraft: Java Edition</b><small>Vanilla and Fabric instances.</small></div></div>
+        <div class="limit-item"><span class="limit-check">✓</span><div><b>Curated mod sets</b><small>Performance, Visuals, HUD, and Quality of Life bundles from Modrinth.</small></div></div>
+        <div class="limit-item"><span class="limit-cross">—</span><div><b>Other mod loaders</b><small>Forge, NeoForge, and Quilt are not supported in this build.</small></div></div>
+        <div class="limit-item"><span class="limit-cross">—</span><div><b>Other mod platforms</b><small>No CurseForge support or modpack import yet.</small></div></div>
+        <div class="limit-item"><span class="limit-cross">—</span><div><b>Linux on ARM</b><small>Not supported by the current build.</small></div></div>
+        <div class="limit-item"><span class="limit-cross">—</span><div><b>In-game mod tools</b><small>No built-in HUD editor or in-game mod menu; Mod Menu is available in the Quality of Life set.</small></div></div>
+      </div>
+    </section>
+
+    <section class="privacy-strip section-wrap">
+      <div class="privacy-icon">⌑</div><div><div class="section-label">TRANSPARENCY FIRST</div><h2>Your account stays <em>on your device.</em></h2><p>Lantern stores sign-in data locally. The current build does not encrypt its saved refresh token, so protect your device and never share the Lantern data folder.</p></div><a class="text-link" href="privacy.html">Read the privacy details <span>↗</span></a>
+    </section>
+
+    <section class="download-section">
+      <div class="download-glow"></div>
+      <div class="section-wrap download-inner">
+        <div class="section-label">04 — TAKE IT WITH YOU</div>
+        <h2>Make room<br>for <em>your next world.</em></h2>
+        <p>Lantern is an early build for Minecraft: Java Edition. Download the JAR and run it with Java 21 or newer.</p>
+        <div class="download-actions"><a class="button button-primary button-download" href="downloads/lantern.jar" download>Download Lantern <span>↓</span></a><a class="text-link" href="privacy.html">Privacy & security <span>↗</span></a></div>
+        <div class="download-details"><span>VERSION 0.1.0</span><i></i><span>JAR FILE</span><i></i><span>JAVA 21+</span><i></i><span>EARLY ACCESS</span></div>
+        <div class="platform-note">* Windows, macOS and Linux (x86-64) are supported by the current build. Linux on ARM is not supported. Your system may need a compatible Java runtime.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap">
+    <a class="brand footer-brand" href="./"><img src="assets/lantern-mark.svg" alt="" width="30" height="30"><span>lantern<span class="brand-period">.</span></span></a>
+    <p>Independent project. Not affiliated with Mojang or Microsoft.</p>
+    <div class="footer-links"><a href="privacy.html">Privacy</a><a href="https://modrinth.com" target="_blank" rel="noopener">Modrinth ↗</a><a href="https://www.minecraft.net" target="_blank" rel="noopener">Minecraft ↗</a><a class="repo-link" hidden target="_blank" rel="noopener">GitHub ↗</a></div>
+    <span class="copyright">© <span id="year">2026</span> LANTERN</span>
+  </footer>
+</body>
+</html>
